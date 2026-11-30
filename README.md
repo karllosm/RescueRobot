@@ -20,11 +20,9 @@ The main objective is to build a reliable and adaptable platform capable of hand
 ## Main Features
 
 - Autonomous line following using multiple infrared sensors.
-- PID-based motor control.
+- PI-based motor control.
 - Color detection for identifying specific track elements.
 - IMU integration for orientation and movement control.
-- Computer vision for object identification and rescue-related tasks.
-- Servo-controlled mechanisms for object manipulation.
 - Modular electronic and mechanical architecture.
 
 ## Hardware
@@ -34,7 +32,6 @@ The current hardware architecture is based on the following components:
 | Component            | Function                                  |
 | -------------------- | ----------------------------------------- |
 | ESP32-S3             | Main embedded control system              |
-| Raspberry Pi 5 (8GB) | Computer vision and high-level processing |
 | TB6612FNG            | Dual H-bridge motor drivers               |
 | Infrared sensors     | Line detection                            |
 | TCS34725             | Color detection                           |
@@ -82,8 +79,6 @@ Planned subsystems include:
 2. **Motor Control:** Speed and direction management.
 3. **Sensor Processing:** Infrared and color sensor readings.
 4. **Motion Control:** Orientation and movement corrections using the IMU.
-5. **Computer Vision:** Image processing and object identification.
-6. **Rescue Mechanism:** Servo control and object manipulation.
 
 ## Repository Structure
 
@@ -126,6 +121,6 @@ Development updates, CAD models, PCB designs, technical documentation and experi
 
 **Developed by Karllos Miguel Oliveira dos Santos**
 
-Electrotechnics Student | Robotics and Embedded Systems
+Electrotechnics Student
 
 [GitHub](https://github.com/karllosm)
