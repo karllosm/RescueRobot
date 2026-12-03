@@ -542,9 +542,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./",
       "specctra_dsn": "",
-      "step": "",
+      "step": "TCS_Board.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
