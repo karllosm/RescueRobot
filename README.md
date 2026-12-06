@@ -1,4 +1,5 @@
 # Rescue Line Robot
+<img width="738" height="576" alt="image" src="https://github.com/user-attachments/assets/1128892c-2cb4-467f-aae3-36a701ebebd7" />
 
 An autonomous rescue robot developed for the **Brazilian Robotics Olympiad (OBR)**, specifically for the Rescue Line category.
 
