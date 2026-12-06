@@ -38,7 +38,6 @@ The current hardware architecture is based on the following components:
 | TCS34725             | Color detection                           |
 | I2C Multiplexer      | Multiple I2C devices                      |
 | MPU9250              | Orientation and motion sensing            |
-| Servo motors         | Rescue mechanism control                  |
 | DC geared motors     | Robot locomotion                          |
 
 *Hardware specifications and component selection may change during development.*
@@ -56,7 +55,7 @@ The robot's mechanical structure is being developed using CAD software, with a f
 
 Most structural components are intended to be manufactured using 3D printing.
 
-## Electronics and PCB Development
+## Electronics and 1 layer PCB Development
 
 The electronic system is being designed around dedicated modules for different robot functions.
 
